@@ -1,0 +1,176 @@
+
+local_backend: true
+
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "profile"
+    label: "Artist Profile"
+    files:
+      - name: "artist"
+        label: "Artist Information"
+        file: "content/profile.json"
+        fields:
+          - label: "Professional Role"
+            name: "professional_role"
+            widget: "string"
+            default: "Musician / Producer"
+            hint: "Short professional description displayed above the artist name."
+
+          - label: "Artist Name"
+            name: "name"
+            widget: "string"
+
+          - label: "Professional Tagline"
+            name: "tagline"
+            widget: "string"
+            default: "Music Production · Performance · Composition"
+
+          - label: "Hero Image"
+            name: "hero_image"
+            widget: "image"
+            required: false
+            hint: "Upload the main background image of your website."
+
+          - label: "Show About Section"
+            name: "show_about"
+            widget: "boolean"
+            default: true
+
+          - label: "About Section Title"
+            name: "about_title"
+            widget: "string"
+            default: "Behind the sound."
+
+          - label: "Biography"
+            name: "biography"
+            widget: "text"
+
+          - label: "Musical Background"
+            name: "musical_background"
+            widget: "text"
+            required: false
+            hint: "Describe your musical education and experience."
+
+          - label: "Main Instruments"
+            name: "main_instruments"
+            widget: "list"
+            required: false
+            field:
+              label: "Instrument"
+              name: "instrument"
+              widget: "string"
+
+          - label: "Currently Learning"
+            name: "currently_learning"
+            widget: "text"
+            required: false
+
+          - label: "Show Music Section"
+            name: "show_music"
+            widget: "boolean"
+            default: true
+
+          - label: "Music Section Title"
+            name: "music_title"
+            widget: "string"
+            default: "Listen to the work."
+
+          - label: "Music Section Description"
+            name: "music_description"
+            widget: "text"
+            required: false
+
+          - label: "Music Links"
+            name: "music_links"
+            widget: "list"
+            required: false
+            fields:
+              - label: "Platform"
+                name: "platform"
+                widget: "string"
+
+              - label: "Description"
+                name: "description"
+                widget: "string"
+
+              - label: "URL"
+                name: "url"
+                widget: "string"
+
+          - label: "Projects Section Title"
+            name: "projects_title"
+            widget: "string"
+            default: "Selected work."
+
+          - label: "Projects Section Description"
+            name: "projects_description"
+            widget: "text"
+            required: false
+
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            required: false
+            collapsed: true
+            summary: "{{fields.title}}"
+            fields:
+              - label: "Project Title"
+                name: "title"
+                widget: "string"
+
+              - label: "Category"
+                name: "type"
+                widget: "string"
+
+              - label: "Year"
+                name: "year"
+                widget: "string"
+
+              - label: "Description"
+                name: "description"
+                widget: "text"
+
+              - label: "Project URL"
+                name: "url"
+                widget: "string"
+                required: false
+
+              - label: "Visible on Website"
+                name: "visible"
+                widget: "boolean"
+                default: true
+
+          - label: "Contact Section Title"
+            name: "contact_title"
+            widget: "string"
+            default: "Let's make something sound."
+
+          - label: "Contact Introduction"
+            name: "contact_intro"
+            widget: "text"
+            required: false
+
+          - label: "Contact Email"
+            name: "email"
+            widget: "string"
+
+          - label: "Social Links"
+            name: "social_links"
+            widget: "list"
+            required: false
+            collapsed: true
+            summary: "{{fields.platform}}"
+            fields:
+              - label: "Platform"
+                name: "platform"
+                widget: "string"
+
+              - label: "URL"
+                name: "url"
+                widget: "string"

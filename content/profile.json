@@ -1,0 +1,56 @@
+{
+  "music_description": "Productions, performances and musical explorations. Discover the music through the platforms below.",
+  "show_music": true,
+  "about_title": "Behind the sound.",
+  "main_instruments": [
+    "Electric guitar",
+    "Piano"
+  ],
+  "social_links": [
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/"
+    }
+  ],
+  "name": "Test Artist",
+  "show_about": true,
+  "contact_intro": "Open to musical collaborations, creative projects and new opportunities.",
+  "tagline": "Music Production · Performance · Composition",
+  "professional_role": "Musician / Producer",
+  "projects_title": "Selected work.",
+  "biography": "This is my first CMS test.",
+  "hero_image": "/uploads/hero-music-v2.png",
+  "currently_learning": "Currently exploring classical guitar and violin.",
+  "projects_description": "A selection of productions, compositions and collaborations.",
+  "contact_title": "Let's make something sound.",
+  "projects": [
+    {
+      "visible": true,
+      "title": "First Production Project",
+      "type": "Music Production",
+      "year": "2026",
+      "description": "My first music production project.",
+      "url": "https://example.com"
+    }
+  ],
+  "email": "artist@example.com",
+  "musical_background": "Currently studying music production, with a foundation in electric guitar and piano.",
+  "music_title": "Listen to the work.",
+  "music_links": [
+    {
+      "platform": "Spotify",
+      "description": "Music & releases",
+      "url": "\thttps://open.spotify.com/"
+    },
+    {
+      "platform": "SoundCloud",
+      "description": "Productions & experiments",
+      "url": "https://soundcloud.com/"
+    },
+    {
+      "platform": "YouTube",
+      "description": "Covers & Videos",
+      "url": "https://youtube.com/"
+    }
+  ]
+}
